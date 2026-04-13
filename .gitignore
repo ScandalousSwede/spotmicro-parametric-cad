@@ -1,0 +1,19 @@
+# Generated outputs
+outputs/
+*.stl
+*.step
+*.3mf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor/OS
+.backup-*
+*.backup-*
+.env
+*.swp
+*~
+.DS_Store
+Thumbs.db
